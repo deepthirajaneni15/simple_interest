@@ -10,4 +10,6 @@ int main(){
   scanf("%f",&rate);
   
   printf("enter time (in years):");
+  scanf("%f",&time);
 
+  
