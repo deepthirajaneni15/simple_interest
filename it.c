@@ -7,4 +7,6 @@ int main(){
   scanf("%f",&principal);
 
   printf("enter rate of interest(per annum):");
+  scanf("%f",&rate);
+
 
