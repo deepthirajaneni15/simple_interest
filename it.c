@@ -6,3 +6,5 @@ int main(){
   printf("enter the principal amount:")
   scanf("%f",&principal);
 
+  printf("enter rate of interest(per annum):");
+
