@@ -14,4 +14,6 @@ int main(){
 
   simple_interest=(principal*time*rate)/100;
 
+  printf("Simple Interest: %.2f\n",simple_interest);
+
 
