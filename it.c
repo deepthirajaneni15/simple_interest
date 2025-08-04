@@ -12,4 +12,6 @@ int main(){
   printf("enter time (in years):");
   scanf("%f",&time);
 
-  
+  simple_interest=(principal*time*rate)/100;
+
+
