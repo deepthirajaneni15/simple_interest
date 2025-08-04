@@ -3,3 +3,5 @@
 int main(){
   float principal,rate,time,simple_interest;
 
+  printf("enter the principal amount:")
+
