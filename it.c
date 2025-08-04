@@ -8,5 +8,6 @@ int main(){
 
   printf("enter rate of interest(per annum):");
   scanf("%f",&rate);
-
+  
+  printf("enter time (in years):");
 
